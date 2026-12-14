@@ -1,0 +1,15 @@
+# Clingy: Magnet Puzzle Game
+
+> Clingy is a free magnet puzzle game for Android by Vinorali Labs. You tap bar magnets to turn them. Opposite poles pull together from across the board, matching poles that touch shove apart, and you win by sliding every loose magnet off the edge in as few taps as possible.
+
+- Platform: Android 7.0 and later. Version 1.0.
+- Price: free, with ads (Google AdMob). No in-app purchases.
+- Content: 120 levels in six chapters, plus a new daily puzzle with a streak.
+- Plays offline. No account. Unlimited undo. Hints are earned by playing or by choosing to watch a short ad.
+- Developer: Vinorali Labs (VINORALILABS), Karimnagar, Telangana, India. Contact: vinoralilabs@gmail.com
+
+## Pages
+
+- [About Clingy](https://vinoralilabs.github.io/clingy/): what the game is, how to play, questions and answers
+- [Privacy policy](https://vinoralilabs.github.io/clingy/privacy/): what the game stores and what Google collects for ads
+- [Play policy compliance report](https://vinoralilabs.github.io/clingy/compliance/): permissions, data, ads and content

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vinoralilabs.github.io/clingy/sitemap.xml
