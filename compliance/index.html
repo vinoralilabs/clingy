@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clingy Play policy compliance report</title>
+<meta name="description" content="How Clingy: Magnet Puzzle Game meets Google Play developer policies.">
+<link rel="canonical" href="https://vinoralilabs.github.io/clingy/compliance/">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../icon.png">
+<style>
+:root{--bg:#15122b;--panel:#1d1838;--line:#332c5e;--text:#fff7e8;--muted:#b3adda;--pink:#ff4fa3;--blue:#3ec5ff;--lime:#c6ff3d;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 72px}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:21px;margin:34px 0 8px;text-wrap:balance}
+p,li{color:var(--text)}
+.meta{color:var(--muted);margin:0 0 26px}
+a{color:var(--lime)}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:18px 0}
+.card strong{color:var(--lime)}
+table{width:100%;border-collapse:collapse;margin:10px 0 0;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 10px;border-top:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;width:38%}
+.wrap{overflow-x:auto}
+.brand{display:flex;align-items:center;gap:14px;margin:0 0 28px}
+.brand img{width:64px;height:64px;border-radius:16px}
+.brand b{font-size:22px}
+.brand span{display:block;color:var(--muted);font-size:15px}
+.btn{display:inline-block;background:var(--lime);color:#0b0918;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 18px;margin:6px 10px 0 0}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+footer{color:var(--muted);font-size:14px;margin-top:44px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img src="../icon.png" alt="Clingy app icon"><div><b>Clingy</b><span>Magnet puzzle game by Vinorali Labs</span></div></div>
+<h1>Clingy: Google Play policy compliance report</h1>
+<p class="meta">Version 1.0 (package com.vinoralilabs.clingy). Prepared 14 December 2026 by Vinorali Labs. This report describes the app as built for its first release.</p>
+
+<div class="card"><strong>Summary:</strong> a single-player puzzle game that plays offline, with no purchases and no accounts. It shows Google AdMob ads (rewarded and full-screen), and the ads SDK is the only part that uses the internet or collects data.</div>
+
+<h2>App at a glance</h2>
+<div class="wrap"><table>
+<tr><th>Type</th><td>Game, puzzle, single player, offline</td></tr>
+<tr><th>Developer</th><td>Vinorali Labs (VINORALILABS)</td></tr>
+<tr><th>Target API level</th><td>36 (Android 16). Minimum API level 24 (Android 7.0)</td></tr>
+<tr><th>Native code</th><td>None of our own. Check the App bundle explorer in Play Console for the 16 KB page-size result once the AAB is uploaded</td></tr>
+<tr><th>Third-party SDKs</th><td>Google Mobile Ads SDK 25.5.0 and Google User Messaging Platform 4.0.0 (consent). No others</td></tr>
+<tr><th>Monetisation</th><td>Ads only: rewarded ads for hints and full-screen ads between levels. No purchases</td></tr>
+</table></div>
+
+<h2>Permissions</h2>
+<div class="wrap"><table>
+<tr><th>android.permission.VIBRATE</th><td>Short vibration feedback on taps. Can be turned off in settings.</td></tr>
+<tr><th>android.permission.INTERNET, ACCESS_NETWORK_STATE</th><td>Used only by the Google Mobile Ads SDK to load ads</td></tr>
+<tr><th>com.google.android.gms.permission.AD_ID</th><td>Added by the Google Mobile Ads SDK. Declared in Play Console as used for advertising</td></tr>
+<tr><th>ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS, WAKE_LOCK, FOREGROUND_SERVICE</th><td>Added automatically by Google's ads libraries, as seen in the built app. The app itself starts no foreground service</td></tr>
+<tr><th>Location, storage, camera, contacts, notifications</th><td>Not requested</td></tr>
+<tr><th>Accessibility API, foreground services, exact alarms, all-files access</th><td>Not used, so no permission declaration or demo video is needed</td></tr>
+</table></div>
+
+<h2>User data and Data safety</h2>
+<div class="wrap"><table>
+<tr><th>Data collected and shared</th><td>By the Google Mobile Ads SDK only: approximate location (from IP address), app interactions, diagnostics, and device or other IDs. Purposes: advertising, analytics, fraud prevention. Encrypted in transit</td></tr>
+<tr><th>Data collected by the developer</th><td>None</td></tr>
+<tr><th>On-device storage</th><td>Game progress and settings, kept in the app's private storage</td></tr>
+<tr><th>Account or login</th><td>None</td></tr>
+<tr><th>Advertising ID</th><td>Used by the Google Mobile Ads SDK</td></tr>
+<tr><th>Consent</th><td>Google User Messaging Platform message shown where required (EEA, UK, Switzerland) before any ad request. A "privacy choices" entry in settings reopens it</td></tr>
+<tr><th>Privacy policy</th><td><a href="../privacy/">vinoralilabs.github.io/clingy/privacy</a>, also linked inside the app's settings</td></tr>
+</table></div>
+
+<h2>Content</h2>
+<div class="wrap"><table>
+<tr><th>Violence, sexual content, profanity, drugs, gambling</th><td>None</td></tr>
+<tr><th>User-generated content or chat</th><td>None</td></tr>
+<tr><th>Expected content rating</th><td>Everyone / 3+ (to be confirmed by the rating questionnaire)</td></tr>
+<tr><th>Target audience</th><td>13 and over. Not submitted to the Families programme</td></tr>
+</table></div>
+
+<h2>Ads and payments</h2>
+<p>The app sells nothing. It shows ads through Google AdMob in two places:</p>
+<ul>
+<li><strong>Rewarded ad.</strong> Shown only when the player has no hints, taps the hint button and then chooses "watch ad". Watching to the end gives 2 hints. Closing early gives nothing, and the app says so.</li>
+<li><strong>Full-screen ad.</strong> Shown only after a level is won and the player taps "next level". None in the first 6 levels, at most one per 3 wins, and never within 2 minutes of the last ad. Never on app open, on exit or in the middle of a level.</li>
+</ul>
+<p>Ads are requested with a maximum content rating of PG. The app is listed as containing ads. Hints can also be earned through play, and every player starts each day with at least three.</p>
+
+<h2>Store listing and metadata</h2>
+<ul>
+<li>Title is 26 characters with no emoji, capitals-only words, or claims about price or ranking.</li>
+<li>Screenshots are real captures of the game with a short caption.</li>
+<li>The description states what the game does and makes no performance or comparison claims.</li>
+</ul>
+
+<h2>Intellectual property</h2>
+<ul>
+<li>Game rules, code, level designs, artwork and sound are original work by Vinorali Labs. All artwork is drawn in code and all sound is synthesised in code.</li>
+<li>Fonts: Unbounded and Outfit, both under the SIL Open Font License 1.1. Licence texts are included with the source.</li>
+<li>No third-party characters, brands, music or images are used.</li>
+</ul>
+
+<h2>Behaviour</h2>
+<ul>
+<li>The app does not run in the background, show notifications, start on boot or draw over other apps.</li>
+<li>The only external link is the privacy policy, which opens in the user's browser. Ads may open their own destinations when tapped.</li>
+<li>The share button uses the standard Android share sheet with a short text the user can read before sending.</li>
+<li>The embedded game page is bundled inside the app. The app downloads no code of its own after install; ad content is delivered by Google's SDK.</li>
+</ul>
+
+<h2>Items confirmed at upload time</h2>
+<ul>
+<li>Content rating questionnaire result</li>
+<li>Data safety form completed for the Google Mobile Ads SDK, "Contains ads" set to yes, advertising ID declaration completed</li>
+<li>app-ads.txt published on the developer website</li>
+<li>App signed with the Vinorali Labs upload key through Play App Signing</li>
+</ul>
+
+<footer>Clingy is developed by VINORALILABS (Vinorali Labs), Karimnagar, Telangana, India. Contact: <a href="mailto:vinoralilabs@gmail.com">vinoralilabs@gmail.com</a></footer>
+</main>
+</body>
+</html>
