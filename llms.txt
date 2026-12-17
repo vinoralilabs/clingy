@@ -4,7 +4,7 @@
 
 - Platform: Android 7.0 and later. Version 1.0.
 - Price: free, with ads (Google AdMob). No in-app purchases.
-- Content: 120 levels in six chapters, plus a new daily puzzle with a streak.
+- Content: 180 levels in eight chapters, plus a new daily puzzle with a streak.
 - Plays offline. No account. Unlimited undo. Hints are earned by playing or by choosing to watch a short ad.
 - Developer: Vinorali Labs (VINORALILABS), Karimnagar, Telangana, India. Contact: vinoralilabs@gmail.com
 
