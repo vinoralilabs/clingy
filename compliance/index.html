@@ -49,7 +49,7 @@ footer{color:var(--muted);font-size:14px;margin-top:44px;border-top:1px solid va
 <tr><th>Target API level</th><td>36 (Android 16). Minimum API level 24 (Android 7.0)</td></tr>
 <tr><th>Native code</th><td>None of our own. Check the App bundle explorer in Play Console for the 16 KB page-size result once the AAB is uploaded</td></tr>
 <tr><th>Third-party SDKs</th><td>Google Mobile Ads SDK 25.5.0 and Google User Messaging Platform 4.0.0 (consent). No others</td></tr>
-<tr><th>Monetisation</th><td>Ads only: rewarded ads for hints and full-screen ads between levels. No purchases</td></tr>
+<tr><th>Monetisation</th><td>Ads only. Rewarded ads, always the player's choice: more hints, skip a level, boost a level to three stars, double the daily gift. Full-screen ads only between levels: none in the first six levels, at most one per three wins and never two within two minutes. No purchases</td></tr>
 </table></div>
 
 <h2>Permissions</h2>
@@ -58,7 +58,9 @@ footer{color:var(--muted);font-size:14px;margin-top:44px;border-top:1px solid va
 <tr><th>android.permission.INTERNET, ACCESS_NETWORK_STATE</th><td>Used only by the Google Mobile Ads SDK to load ads</td></tr>
 <tr><th>com.google.android.gms.permission.AD_ID</th><td>Added by the Google Mobile Ads SDK. Declared in Play Console as used for advertising</td></tr>
 <tr><th>ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION, ACCESS_ADSERVICES_TOPICS, WAKE_LOCK, FOREGROUND_SERVICE</th><td>Added automatically by Google's ads libraries, as seen in the built app. The app itself starts no foreground service</td></tr>
-<tr><th>Location, storage, camera, contacts, notifications</th><td>Not requested</td></tr>
+<tr><th>android.permission.POST_NOTIFICATIONS</th><td>Only for the optional daily reminder. Off by default; Android asks the player when they turn it on. One local notification a day, nothing sent anywhere</td></tr>
+<tr><th>android.permission.RECEIVE_BOOT_COMPLETED</th><td>Puts the daily reminder back after the phone restarts, only if the player turned it on</td></tr>
+<tr><th>Location, storage, camera, contacts</th><td>Not requested</td></tr>
 <tr><th>Accessibility API, foreground services, exact alarms, all-files access</th><td>Not used, so no permission declaration or demo video is needed</td></tr>
 </table></div>
 
